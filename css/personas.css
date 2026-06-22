@@ -1,0 +1,95 @@
+.panel {
+  margin-bottom: 28px;
+  padding: 24px;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  box-shadow: var(--sombra);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.formulario-persona {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 16px;
+}
+
+.formulario-persona label {
+  flex: 1 1 170px;
+  font-weight: bold;
+}
+
+.formulario-persona input {
+  width: 100%;
+  margin-top: 7px;
+  padding: 10px;
+  border: 1px solid #aeb9c2;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.formulario-persona input:focus {
+  border-color: var(--primario);
+  outline: 2px solid rgba(49, 92, 140, 0.2);
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--borde);
+  text-align: left;
+}
+
+th {
+  color: var(--blanco);
+  background: var(--primario);
+}
+
+tbody tr:nth-child(even) {
+  background: #f4f7fa;
+}
+
+.boton-eliminar {
+  padding: 7px 11px;
+  background: var(--peligro);
+  font-size: 0.9rem;
+}
+
+.boton-eliminar:hover {
+  background: #841b13;
+}
+
+.fila-vacia td {
+  padding: 25px;
+  color: #60717e;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .panel {
+    padding: 18px;
+  }
+
+  .formulario-persona {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .formulario-persona label {
+    flex-basis: auto;
+  }
+}
+
