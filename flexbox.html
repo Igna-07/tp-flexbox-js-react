@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 1 - Flexbox</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/flexbox.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <h1>Ejercicio 1</h1>
+      <p>Tarjetas con Flexbox y JavaScript</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <a class="volver" href="index.html">← Volver al inicio</a>
+
+    <section>
+      <div class="titulo-acciones">
+        <div>
+          <h2>Materias de la carrera</h2>
+          <p>Los elementos se generan desde un arreglo de JavaScript.</p>
+        </div>
+        <button id="boton-ordenar" type="button">Ordenar por nombre</button>
+      </div>
+
+      <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Trabajo práctico de Programación</p>
+  </footer>
+
+  <script src="js/flexbox.js"></script>
+</body>
+</html>
+

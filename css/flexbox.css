@@ -1,0 +1,54 @@
+.titulo-acciones {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.titulo-acciones h2 {
+  margin: 0 0 8px;
+}
+
+.titulo-acciones p {
+  margin: 0;
+}
+
+.contenedor-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 18px;
+}
+
+.tarjeta-materia {
+  flex: 1 1 280px;
+  max-width: 340px;
+  padding: 20px;
+  background: var(--blanco);
+  border-top: 5px solid var(--primario);
+  border-radius: 7px;
+  box-shadow: var(--sombra);
+}
+
+.tarjeta-materia h3 {
+  margin: 0 0 10px;
+}
+
+.tarjeta-materia p {
+  margin: 6px 0;
+}
+
+.nivel {
+  color: var(--primario-oscuro);
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .titulo-acciones {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
